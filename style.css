@@ -1,3 +1,7 @@
+.container{
+  display: flex;
+}
+
 nav{
   padding:5px
 }
