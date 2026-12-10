@@ -2,11 +2,43 @@
   display: flex;
 }
 
-nav{
-  padding:5px
+#main{
+    display: flex;
+    flex-direction: column;
 }
+
+#info{
+  flex: 1;
+}
+
+p{
+  color: white;
+  font-size: 18px;
+  font-family: 'Times New Roman';
+}
+#banner{
+    display: flex;
+    padding: 0px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaQUthzDchDWZ1acB3XJtZsDllHzWlRn_7CstK8iAnN1Q1BkpdkvztJO03&s=10);
+    width: 10000px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid rgb(68, 0, 0);
+}
+
+nav{
+  padding:10px;
+  background-color: darkred;
+  border: 3px solid rgb(68, 0, 0);
+  height: 25px;
+}
+
 nav a{
   color:black;
+  font-weight: bold;
   margin:0 10px 0 10px;
   display:inline-block;
   width:20%;
@@ -16,13 +48,67 @@ nav a{
 body{
   font-family: Arial;
 }
+
+#maininfo{
+   display: flex;
+   border-left-color: black;
+   background-color: white;
+   border-left: 2px solid black;
+   border-right: 2px solid black;
+}
+
+#info{
+  flex: 2;
+  padding: 2px;
+}
+
+
 a{
   text-decoration: none;
 }
+
 nav a:hover{
   border-bottom: 2px solid black;
 }
-.banner{
+
+#hpinfo{
+    width: 400px;
+    padding: 10px;
+    flex: 1;
+}
+
+#hpinfo p{
+  padding: 20px;
+}
+#info{
+  flex: 3;
+}
+
+#gallery{
+  flex: 2;
+  padding: 10px;
+}
+
+#banner{
   color: white;
   font-size: 40pt;
+} 
+
+
+#gallery img{
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 8px;
+}
+#fact h1{
+  color: white;
+}
+#factinfo{
+  background-color: rgb(0, 0, 0);
+}
+
+#infocities{
+  background-color: white;
+  color: crimson;
 }
