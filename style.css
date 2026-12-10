@@ -107,8 +107,16 @@ nav a:hover{
 #factinfo{
   background-color: rgb(0, 0, 0);
 }
-
+#factinfo{
+  flex: 2;
+}
 #infocities{
   background-color: white;
   color: crimson;
+}
+
+#infocities img{
+  width: 230px;
+  height: 200px;
+  border: 3px;
 }
