@@ -20,20 +20,21 @@ p{
     display: flex;
     padding: 0px;
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaQUthzDchDWZ1acB3XJtZsDllHzWlRn_7CstK8iAnN1Q1BkpdkvztJO03&s=10);
-    width: 10000px;
+    width: 1500px;
     height: 200px;
     background-size: cover;
     background-position: center;
     justify-content: center;
     align-items: center;
-    border: 3px solid rgb(68, 0, 0);
+    border: 2px solid rgb(68, 0, 0);
 }
 
 nav{
   padding:10px;
-  background-color: darkred;
-  border: 3px solid rgb(68, 0, 0);
-  height: 25px;
+  background-color: rgb(105, 1, 1);
+  border: 2px solid rgb(68, 0, 0);
+  height: 23px;
+  text-align: center;
 }
 
 nav a{
@@ -68,7 +69,8 @@ a{
 }
 
 nav a:hover{
-  border-bottom: 2px solid black;
+  color: white;
+  border-bottom: 2px solid rgb(255, 255, 255);
 }
 
 #hpinfo{
@@ -119,4 +121,20 @@ nav a:hover{
   width: 230px;
   height: 200px;
   border: 3px;
+}
+
+.banner{
+  text-align: center;
+}
+
+#foodinfo{
+  flex: 2;
+}
+
+#foodinfo p{
+  background-color: darkred;
+}
+
+#food img{
+  flex: 1;
 }
