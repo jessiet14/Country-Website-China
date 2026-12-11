@@ -20,7 +20,7 @@ p{
     display: flex;
     padding: 0px;
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaQUthzDchDWZ1acB3XJtZsDllHzWlRn_7CstK8iAnN1Q1BkpdkvztJO03&s=10);
-    width: 1500px;
+    width: 2000px;
     height: 200px;
     background-size: cover;
     background-position: center;
@@ -115,6 +115,7 @@ nav a:hover{
 #infocities{
   background-color: white;
   color: crimson;
+  width: 2000px;
 }
 
 #infocities img{
@@ -137,4 +138,11 @@ nav a:hover{
 
 #food img{
   flex: 1;
+}
+
+#traditionsgallery img{
+    width: 350px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 8px;
 }
