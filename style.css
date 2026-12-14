@@ -157,10 +157,20 @@ nav a:hover{
 }
 
 #cuisinesgallery img{
-    flex:1;
-    margin:20px;
-    padding:50px;
-    border-radius: 20px;
-    border:solid 4px black;
+    width: 350px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 8px;
 }
 
+.card{
+  flex:1;
+  margin:20px;
+  padding:50px;
+  border-radius: 20px;
+  border:solid 4px black;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  width: 450px;
+}
