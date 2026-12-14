@@ -155,3 +155,12 @@ nav a:hover{
     border: 2px solid black;
     margin: 8px;
 }
+
+#cuisinesgallery img{
+    flex:1;
+    margin:20px;
+    padding:50px;
+    border-radius: 20px;
+    border:solid 4px black;
+}
+
