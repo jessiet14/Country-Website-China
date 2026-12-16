@@ -21,7 +21,7 @@ p{
     padding: 0px;
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaQUthzDchDWZ1acB3XJtZsDllHzWlRn_7CstK8iAnN1Q1BkpdkvztJO03&s=10);
     width: 2000px;
-    height: 200px;
+    height: 300px;
     background-size: cover;
     background-position: center;
     justify-content: center;
@@ -33,8 +33,9 @@ nav{
   padding:10px;
   background-color: rgb(105, 1, 1);
   border: 2px solid rgb(68, 0, 0);
-  height: 23px;
+  height: 40px;
   text-align: center;
+  font-size: 25pt;
 }
 
 nav a{
@@ -70,7 +71,7 @@ a{
 
 nav a:hover{
   color: white;
-  border-bottom: 2px solid rgb(255, 255, 255);
+  border-bottom: 4px solid rgb(255, 255, 255);
 }
 
 #hpinfo{
@@ -143,10 +144,23 @@ nav a:hover{
 }
 
 #traditionsgallery img{
-    width: 350px;
-    height: 200px;
+    width: 450px;
+    height: 250px;
     border: 2px solid black;
     margin: 8px;
+    flex-wrap:wrap;
+}
+
+#tagallery{
+  flex-wrap: wrap;
+}
+
+#cuisinesgallery{
+  flex-wrap:wrap;
+}
+
+#traditionsgallery{
+  flex-wrap: wrap;
 }
 
 #tagallery img{
@@ -156,12 +170,8 @@ nav a:hover{
     margin: 8px;
 }
 
-#cuisinesgallery{
-  flex-wrap:wrap;
-}
-
 #cuisinesgallery img{
-    width: 350px;
+    width: 300px;
     height: 200px;
     border: 2px solid black;
     margin: 8px;
@@ -171,6 +181,7 @@ nav a:hover{
 #cuisinesgallery img:hover{
   filter: grayscale(0%);
 }
+
 .card{
   flex:1;
   margin:20px;
@@ -180,5 +191,22 @@ nav a:hover{
   align-items: center;
   text-align: center;
   justify-content: center;
-  width: 450px;
+  width: 400px;
+  background-color: darkred;
+}
+
+#traditionstitle h1{
+  color:white;
+  font-family: 'Times New Roman';
+  font-size: 23pt;
+}
+
+#bullets ul{
+  color: white;
+  font-family: 'Times New Roman';
+  font-size: 15pt;
+}
+
+p{
+  font-size: 15pt;
 }
