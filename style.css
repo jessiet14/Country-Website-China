@@ -210,3 +210,8 @@ nav a:hover{
 p{
   font-size: 15pt;
 }
+
+#factinfo p{
+  color:darkred;
+  font-weight: bold;
+}
