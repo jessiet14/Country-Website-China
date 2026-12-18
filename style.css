@@ -64,7 +64,9 @@ body{
   background-color: darkred;
   padding: 30px;
   text-align: center;
-  border-top: 2px solid black;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+  border-bottom: 2px solid black;
 }
 #info{
   flex: 2;
@@ -116,6 +118,7 @@ nav a:hover{
 }
 #factinfo{
   background-color:darkred;
+  border-left: 2px solid black;
 }
 #factinfo a{
   color: rgb(247, 247, 135);
@@ -128,6 +131,8 @@ nav a:hover{
   background-color: white;
   color: crimson;
   width: 2000px;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
 }
 
 #infocities img{
@@ -188,9 +193,7 @@ nav a:hover{
     height: 200px;
     border: 2px solid black;
     margin: 8px;
-    /*
     filter: grayscale(80%);
-*/
     }
 
 #cuisinesgallery img:hover{
@@ -231,8 +234,9 @@ p{
   font-weight: bold;
 }
 #map img{
-  width: 1200px;
+  width: 1000px;
   height: 400px;
+  border-right: 2px solid black;
 }
 #factinfo img{
   height: 200px;
