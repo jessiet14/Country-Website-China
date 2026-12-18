@@ -27,6 +27,7 @@ p{
     justify-content: center;
     align-items: center;
     border: 2px solid rgb(68, 0, 0);
+    text-shadow: 1px 2px 3px black;
 }
 
 nav{
@@ -59,6 +60,12 @@ body{
    border-right: 2px solid black;
 }
 
+#footer{
+  background-color: darkred;
+  padding: 30px;
+  text-align: center;
+  border-top: 2px solid black;
+}
 #info{
   flex: 2;
   padding: 2px;
@@ -94,7 +101,7 @@ nav a:hover{
 
 #banner{
   color: white;
-  font-size: 40pt;
+  font-size: 60pt;
 } 
 
 
@@ -105,10 +112,14 @@ nav a:hover{
     margin: 8px;
 }
 #fact h1{
-  color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
 }
 #factinfo{
-  background-color: rgb(221, 205, 114);
+  background-color:darkred;
+}
+#factinfo a{
+  color: rgb(247, 247, 135);
+  padding: 20px;
 }
 #factinfo{
   flex: 2;
@@ -164,10 +175,12 @@ nav a:hover{
 }
 
 #tagallery img{
-    width: 400px;
-    height: 200px;
+    width: 450px;
+    height: 300px;
     border: 2px solid black;
     margin: 8px;
+    align-items: center;
+    align-content: center;
 }
 
 #cuisinesgallery img{
@@ -214,4 +227,7 @@ p{
 #factinfo p{
   color:darkred;
   font-weight: bold;
+}
+#map img{
+  width: 800px;
 }
