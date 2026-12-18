@@ -188,8 +188,10 @@ nav a:hover{
     height: 200px;
     border: 2px solid black;
     margin: 8px;
+    /*
     filter: grayscale(80%);
-}
+*/
+    }
 
 #cuisinesgallery img:hover{
   filter: grayscale(0%);
